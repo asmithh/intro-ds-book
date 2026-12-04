@@ -1,0 +1,18 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 94c56252-2b61-45fc-9bc8-372fe89feb62
+  title: Intro to Data Science
+  description: Jupyter Book textbook for Intro to Data Science (STAT 130) at Holy Cross, Spring '27.
+  keywords:
+    - data-science
+    - social-media
+    - python
+  authors: Alyssa H. Smith
+  github: asmithh/intro-ds-book
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
