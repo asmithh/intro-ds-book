@@ -19,6 +19,10 @@ project:
     
 site:
   template: book-theme
+  parts:
+    primary_sidebar_footer: ""
+  options:
+    logo_text: "Intro DS"
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
