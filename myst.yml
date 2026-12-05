@@ -23,7 +23,7 @@ site:
     primary_sidebar_footer: ""
   options:
     logo_text: "Intro DS"
-    logo: images/frontmatter/poppy_face.jpg
+    logo: images/frontmatter/poppy_face.JPG
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
