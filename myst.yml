@@ -20,6 +20,7 @@ project:
     - file: 2_Chapter01.ipynb
     - file: 3_Chapter02.ipynb
     - file: 4_Chapter03.ipynb
+    - file: 5_Chapter04.ipynb
     
 site:
   template: book-theme
